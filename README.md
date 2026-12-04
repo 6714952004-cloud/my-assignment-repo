@@ -16,6 +16,8 @@ Clone repository นี้ไปยังเครื่องคอมพิว
 
 
 ## ผลการทดสอบการทำงาน
+<img width="294" height="159" alt="Screenshot 2026-12-04 143904" src="https://github.com/user-attachments/assets/2cf88dc3-6ba5-4ee4-9d57-f533632f24d4" />
+<img width="275" height="94" alt="Screenshot 2026-12-04 143908" src="https://github.com/user-attachments/assets/a6d97dac-0c09-40d0-b56b-788f9bd4d17c" />
 
 
 ### ภาพแสดงสถานะระบบตอนปกติ (Online)
